@@ -1,0 +1,7 @@
+beautifulsoup4
+lxml
+openpyxl
+pandas
+python-dotenv
+pywin32
+requests

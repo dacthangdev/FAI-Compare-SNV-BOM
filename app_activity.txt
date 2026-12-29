@@ -1,0 +1,106 @@
+{"time": "2026-12-26 15:14:58", "user": "M006122", "action": "login_failed", "details": "RuntimeError"}
+{"time": "2026-12-26 15:15:02", "user": "M006122", "action": "login_failed", "details": "RuntimeError"}
+{"time": "2026-12-26 15:15:23", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-26 15:16:32", "user": "M006122", "action": "run_started", "details": "4 SN."}
+{"time": "2026-12-26 15:16:43", "user": "M006122", "action": "sn_success", "details": "HA876CC00304Z2: V20_N243S WW_LANE1_20261226_712322f926494838800f5112a8391031.xlsx"}
+{"time": "2026-12-26 15:16:43", "user": "M006122", "action": "sn_failed", "details": "HA876CC00301S1: ValueError: Failed to process Panel SN to SIP"}
+{"time": "2026-12-26 15:16:47", "user": "M006122", "action": "sn_success", "details": "HMHJ03001Z20000QMK: V52_N243S CN_LANE1_20261226_6d9a8586e80f45c09b7447e0a5fbfcca.xlsx"}
+{"time": "2026-12-26 15:16:54", "user": "M006122", "action": "sn_success", "details": "HMHJ030035W0000QMK: V52_N243S CN_LANE2_20261226_30502a00c52747b28a167b529e079d22.xlsx"}
+{"time": "2026-12-26 15:26:40", "user": "M006122", "action": "logout", "details": "Logged out."}
+{"time": "2026-12-26T15:28:22+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-26T15:28:46+07:00", "user": "M006122", "action": "config_updated", "details": "2103-024411-60: N244B CN"}
+{"time": "2026-12-26T15:29:45+07:00", "user": "M006122", "action": "run_started", "details": "4 SN."}
+{"time": "2026-12-26T15:29:58+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC00304Z2: V20_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T15:29:58+07:00", "user": "M006122", "action": "sn_failed", "details": "HA876CC00301S1: ValueError: Failed to process Panel SN to SIP"}
+{"time": "2026-12-26T15:30:03+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03001Z20000QMK: V52_N243S CN_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T15:30:10+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ030035W0000QMK: V52_N243S CN_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T15:35:19+07:00", "user": "M006122", "action": "logout", "details": "Application closed."}
+{"time": "2026-12-26T15:39:15+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-26T15:39:49+07:00", "user": "M006122", "action": "run_started", "details": "4 SN."}
+{"time": "2026-12-26T15:40:16+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC00304Z2: V20_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T15:40:16+07:00", "user": "M006122", "action": "sn_failed", "details": "HA876CC00301S1: ValueError: Failed to process Panel SN to SIP"}
+{"time": "2026-12-26T15:40:21+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03001Z20000QMK: V52_N243S CN_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T15:40:28+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ030035W0000QMK: V52_N243S CN_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T15:42:06+07:00", "user": "M006122", "action": "logout", "details": "Application closed."}
+{"time": "2026-12-26T15:42:28+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-26T15:42:47+07:00", "user": "M006122", "action": "run_started", "details": "4 SN."}
+{"time": "2026-12-26T15:42:57+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC00304Z2: V20_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T15:42:58+07:00", "user": "M006122", "action": "sn_failed", "details": "HA876CC00301S1: ValueError: Failed to process Panel SN to SIP"}
+{"time": "2026-12-26T15:43:05+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03001Z20000QMK: V52_N243S CN_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T15:43:08+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ030035W0000QMK: V52_N243S CN_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T15:43:59+07:00", "user": "M006122", "action": "logout", "details": "Application closed."}
+{"time": "2026-12-26T15:44:34+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-26T15:44:51+07:00", "user": "M006122", "action": "run_started", "details": "4 SN."}
+{"time": "2026-12-26T15:45:04+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC00304Z2: V20_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T15:45:04+07:00", "user": "M006122", "action": "sn_failed", "details": "HA876CC00301S1: ValueError: Failed to process Panel SN to SIP"}
+{"time": "2026-12-26T15:45:11+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03001Z20000QMK: V52_N243S CN_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T15:45:18+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ030035W0000QMK: V52_N243S CN_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T15:56:18+07:00", "user": "M006122", "action": "logout", "details": "Logged out."}
+{"time": "2026-12-26T15:59:44+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-26T15:59:56+07:00", "user": "M006122", "action": "logout", "details": "Logged out."}
+{"time": "2026-12-26T16:00:08+07:00", "user": "M006122", "action": "login_failed", "details": "RuntimeError"}
+{"time": "2026-12-26T16:00:16+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-26T16:03:11+07:00", "user": "M006122", "action": "run_started", "details": "2 SN."}
+{"time": "2026-12-26T16:03:23+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CDE0340D9: V23_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:03:36+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CDE060136: V23_N243S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:17:09+07:00", "user": "M006122", "action": "run_started", "details": "12 SN."}
+{"time": "2026-12-26T16:17:27+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC00304Z2: V20_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:17:41+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC00304S1: V20_N243S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:17:55+07:00", "user": "M006122", "action": "sn_success", "details": "SA866CLR0182H1: V22_N244B WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:18:08+07:00", "user": "M006122", "action": "sn_success", "details": "SA866CLD0E11A9: V22_N244B WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:18:22+07:00", "user": "M006122", "action": "sn_failed", "details": "SA876CDE0340D9: PermissionError: [WinError 5] Access is denied: 'D:\\\\New folder\\\\fai-bom-pnp-compare\\\\output\\\\20261226\\\\SMT1\\\\~V23_N243S WW_LANE1_20261226_f815d1aea9a243ae946059832df3bf9f.xlsx' -> 'D:\\\\New folder\\\\fai-bom-pnp-compare\\\\output\\\\20261226\\\\SMT1\\\\V23_N243S WW_LANE1_20261226.xlsx'"}
+{"time": "2026-12-26T16:18:37+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CDE060136: V23_N243S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:18:45+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03001Z20000QMK: V52_N243S CN_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:18:50+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ030035W0000QMK: V52_N243S CN_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:18:58+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ020015C0000QML: V51_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:19:06+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ02003T20000QML: V51_N243S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:19:13+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03000EC0000LQ7: V51_N244S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:19:21+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03000E60000LQ7: V51_N244S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:19:33+07:00", "user": "M006122", "action": "run_started", "details": "12 SN."}
+{"time": "2026-12-26T16:19:46+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC00304Z2: V20_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:19:57+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC00304S1: V20_N243S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:20:13+07:00", "user": "M006122", "action": "sn_success", "details": "SA866CLR0182H1: V22_N244B WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:20:29+07:00", "user": "M006122", "action": "sn_success", "details": "SA866CLD0E11A9: V22_N244B WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:20:42+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CDE0340D9: V23_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:20:53+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CDE060136: V23_N243S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:20:58+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03001Z20000QMK: V52_N243S CN_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:21:06+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ030035W0000QMK: V52_N243S CN_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:21:12+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ020015C0000QML: V51_N243S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:21:17+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ02003T20000QML: V51_N243S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:21:22+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03000EC0000LQ7: V51_N244S WW_LANE1_20261226.xlsx"}
+{"time": "2026-12-26T16:21:30+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03000E60000LQ7: V51_N244S WW_LANE2_20261226.xlsx"}
+{"time": "2026-12-26T16:49:02+07:00", "user": "M006122", "action": "logout", "details": "Application closed."}
+{"time": "2026-12-28T10:13:10+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-28T10:18:50+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-28T10:19:05+07:00", "user": "M006122", "action": "logout", "details": "Application closed."}
+{"time": "2026-12-28T10:21:19+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-28T10:34:26+07:00", "user": "M006122", "action": "input_invalid", "details": "12 input validation errors."}
+{"time": "2026-12-28T10:36:46+07:00", "user": "M006122", "action": "run_started", "details": "12 SN."}
+{"time": "2026-12-28T10:36:56+07:00", "user": "M006122", "action": "sn_success", "details": "HA876C700206F1: V20_N243S WW_LANE1_20261227_N.xlsx"}
+{"time": "2026-12-28T10:37:07+07:00", "user": "M006122", "action": "sn_success", "details": "HA876CC0030765: V20_N243S WW_LANE2_20261227_N.xlsx"}
+{"time": "2026-12-28T10:37:20+07:00", "user": "M006122", "action": "sn_success", "details": "HA866CD00404TB: V22_N244B WW_LANE1_20261227_N.xlsx"}
+{"time": "2026-12-28T10:37:36+07:00", "user": "M006122", "action": "sn_success", "details": "HA866CD00404BC: V22_N244B WW_LANE2_20261227_N.xlsx"}
+{"time": "2026-12-28T10:37:51+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CDE06318C: V23_N243S WW_LANE1_20261227_N.xlsx"}
+{"time": "2026-12-28T10:38:01+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CCE246161: V23_N243S WW_LANE2_20261227_N.xlsx"}
+{"time": "2026-12-28T10:38:05+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ05007YZ0000QML: V51_N243S WW_LANE1_20261227_N.xlsx"}
+{"time": "2026-12-28T10:38:13+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03009Q60000QML: V51_N243S WW_LANE2_20261227_N.xlsx"}
+{"time": "2026-12-28T10:38:20+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ04002CZ0000QMK: V52_N243S CN_LANE1_20261227_N.xlsx"}
+{"time": "2026-12-28T10:38:26+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ04001GX0000QMK: V52_N243S CN_LANE2_20261227_N.xlsx"}
+{"time": "2026-12-28T10:38:33+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ040002T0000QSZ: V52_N244B WW_LANE1_20261227_N.xlsx"}
+{"time": "2026-12-28T10:38:40+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ03007RA0000QSZ: V52_N244B WW_LANE2_20261227_N.xlsx"}
+{"time": "2026-12-28T12:45:27+07:00", "user": "M006122", "action": "logout", "details": "Logged out."}
+{"time": "2026-12-28T12:46:05+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-28T12:47:05+07:00", "user": "M006122", "action": "logout", "details": "Application closed."}
+{"time": "2026-12-28T13:23:07+07:00", "user": "M006122", "action": "login", "details": "Logged in using the current SFIS checks."}
+{"time": "2026-12-28T13:27:11+07:00", "user": "M006122", "action": "run_started", "details": "10 SN."}
+{"time": "2026-12-28T13:27:21+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CCD0DK2B1: V20_N243S CN_LANE1_20261223_N.xlsx"}
+{"time": "2026-12-28T13:27:32+07:00", "user": "M006122", "action": "sn_success", "details": "SA876CCD0K91UC: V20_N243S CN_LANE2_20261223_N.xlsx"}
+{"time": "2026-12-28T13:27:44+07:00", "user": "M006122", "action": "sn_success", "details": "HA866CD00405T8: V22_N244B WW_LANE1_20261223_N.xlsx"}
+{"time": "2026-12-28T13:27:59+07:00", "user": "M006122", "action": "sn_success", "details": "HA866CD00406VA: V22_N244B WW_LANE2_20261223_N.xlsx"}
+{"time": "2026-12-28T13:28:12+07:00", "user": "M006122", "action": "sn_success", "details": "SA876C9E0GX1EB: V23_N243S WW_LANE1_20261223_N.xlsx"}
+{"time": "2026-12-28T13:28:23+07:00", "user": "M006122", "action": "sn_success", "details": "SA876C9E0G71Y9: V23_N243S WW_LANE2_20261223_N.xlsx"}
+{"time": "2026-12-28T13:28:27+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ01006850000LQ7: V51_N244S WW_LANE1_20261223_N.xlsx"}
+{"time": "2026-12-28T13:28:34+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ0100FGV0000LQ7: V51_N244S WW_LANE2_20261223_N.xlsx"}
+{"time": "2026-12-28T13:28:41+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ00002EV0000RH1: V52_N243B WW_LANE1_20261223_N.xlsx"}
+{"time": "2026-12-28T13:28:48+07:00", "user": "M006122", "action": "sn_success", "details": "HMHJ010012R0000RH1: V52_N243B WW_LANE2_20261223_N.xlsx"}
+{"time": "2026-12-28T14:26:01+07:00", "user": "M006122", "action": "logout", "details": "Application closed."}
